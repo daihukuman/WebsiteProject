@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 80vw;
+    padding-left: 10vw;
+    background-color: #333333;
+}
+
+.top {
+    color: #ffffff;
+    text-align: center;
+    background-color: #666666;
+    border: 3px solid #aaa;
+}
+
+.uranai {
+    background-color: #444444;
+    color: white;
+    border: none;
+    padding: 1%;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20%;
+    margin-left: 41%;
+}
+
+.uranai:hover{
+    background-color: #555555;
+}
+
+main {
+    padding-left: 2.5vw;
+    color: #ffffff;
+    flex: 1;
+    background-color: #666666;
+    border-bottom: 3px solid #aaa;
+    border-left: 3px solid #aaa;
+    border-right: 3px solid #aaa;
+}
