@@ -37,7 +37,8 @@ function uranai(){
              + today.getDate();
 
     const rand = getSeededRandom(seed);
-    const index = Math.floor(rand * mikuzi.length);
+    const code = navigator.userAgent.charCodeAt(Math.floor(rand * navigator.userAgent.length));
+    const index = Math.floor(rand + code * mikuzi.length);
 
     return alert(mikuzi[index]);
 }
