@@ -37,9 +37,15 @@ function uranai(){
              + today.getDate();
 
     const rand = getSeededRandom(seed);
-    const code = navigator.userAgent.charCodeAt(Math.floor(rand * navigator.userAgent.length));
-    const index = Math.floor(rand + code * mikuzi.length);
 
+    const code = navigator.userAgent.charCodeAt(
+    Math.floor(rand * navigator.userAgent.length)
+    );
+
+// 2段階
+    const mixed = getSeededRandom(seed + code);
+
+    const index = Math.floor(mixed * mikuzi.length);
     return alert(mikuzi[index]);
 }
 
